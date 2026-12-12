@@ -1,5 +1,5 @@
 use crate::i18n::gettext;
-use chrono::{Local, TimeZone};
+use jiff::{Timestamp, tz::TimeZone};
 use url::Url;
 
 use crate::db::Article;
@@ -62,7 +62,10 @@ fn lang() -> String {
 }
 
 pub fn format_date(timestamp: f64, format: &str) -> String {
-    Local.timestamp_opt(timestamp as i64, 0).single().map(|d| d.format(format).to_string()).unwrap_or_default()
+    Timestamp::from_second(timestamp as i64)
+        .ok()
+        .map(|timestamp| timestamp.to_zoned_datetime(TimeZone::system()).strftime(format).to_string())
+        .unwrap_or_default()
 }
 
 /// HTML do leitor com links já absolutos: deve ser carregado sem URL base, senão o WebKit

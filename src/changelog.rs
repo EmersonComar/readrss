@@ -22,6 +22,17 @@ pub struct Section {
 
 pub const RELEASES: &[Release] = &[
     Release {
+        version: "0.1.2",
+        date: (2026, 12, 12),
+        added: &[],
+        changed: &[
+            N_("Updated dom_smoothie, dom_query, fancy-regex, and rusqlite."),
+            N_("Replaced the unmaintained Chrono dependency with Jiff for date handling."),
+            N_("Updated the dependency security checks."),
+        ],
+        fixed: &[N_("Addressed dependency advisories by updating SQLite, URL, and JSON libraries.")],
+    },
+    Release {
         version: "0.1.1",
         date: (2026, 10, 24),
         added: &[

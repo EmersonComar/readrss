@@ -16,15 +16,15 @@ msgstr ""
 msgid "Developed with the help of artificial intelligence to meet some particular needs of the author."
 msgstr ""
 
-#: src/about.rs:63
+#: src/about.rs:69
 msgid "Version {version}"
 msgstr ""
 
-#: src/about.rs:64
+#: src/about.rs:70
 msgid "%m/%d/%Y"
 msgstr ""
 
-#: src/about.rs:80 src/window.rs:270
+#: src/about.rs:86 src/window.rs:270
 msgid "Changelog"
 msgstr ""
 
@@ -180,99 +180,115 @@ msgstr ""
 msgid "Keep syncing after the window is closed (use “Quit” to exit)"
 msgstr ""
 
-#: src/changelog.rs:28
-msgid "Installation and automatic updates through the readrss APT repository."
+#: src/changelog.rs:29
+msgid "Updated dom_smoothie, dom_query, fancy-regex, and rusqlite."
 msgstr ""
 
-#: src/changelog.rs:29
-msgid "Debian package with a manual page and the background service enabled for every user."
+#: src/changelog.rs:30
+msgid "Replaced the unmaintained Chrono dependency with Jiff for date handling."
 msgstr ""
 
 #: src/changelog.rs:31
-msgid "The installer in the release archive now uses the same launcher and service files as the package."
+msgid "Updated the dependency security checks."
+msgstr ""
+
+#: src/changelog.rs:33
+msgid "Addressed dependency advisories by updating SQLite, URL, and JSON libraries."
+msgstr ""
+
+#: src/changelog.rs:39
+msgid "Installation and automatic updates through the readrss APT repository."
 msgstr ""
 
 #: src/changelog.rs:40
-msgid "Subscribe to RSS/Atom feeds by entering the feed or website address; the feed is detected automatically."
+msgid "Debian package with a manual page and the background service enabled for every user."
 msgstr ""
 
-#: src/changelog.rs:43
-msgid "Three reading modes: feed summary, full article extracted from the website, and the original page inside the app."
-msgstr ""
-
-#: src/changelog.rs:46
-msgid "Reliable website icons, validated and cached, with an initials avatar when no icon is available."
-msgstr ""
-
-#: src/changelog.rs:47
-msgid "Automatic sync every 5 minutes, 30 minutes or 1 hour, downloading only feeds that changed."
-msgstr ""
-
-#: src/changelog.rs:48
-msgid "Notifications for new articles and an option to keep syncing in the background."
-msgstr ""
-
-#: src/changelog.rs:49
-msgid "Unread and starred articles, search, and mark all as read."
-msgstr ""
-
-#: src/changelog.rs:50
-msgid "OPML import and export to migrate from other feed readers."
+#: src/changelog.rs:42
+msgid "The installer in the release archive now uses the same launcher and service files as the package."
 msgstr ""
 
 #: src/changelog.rs:51
-msgid "Interface in Portuguese, English and Spanish, switchable without restarting."
-msgstr ""
-
-#: src/changelog.rs:52
-msgid "Keyboard shortcuts to navigate and read articles."
-msgstr ""
-
-#: src/changelog.rs:53
-msgid "About dialog and changelog in the main menu."
+msgid "Subscribe to RSS/Atom feeds by entering the feed or website address; the feed is detected automatically."
 msgstr ""
 
 #: src/changelog.rs:54
-msgid "Application icon, also used by the launcher."
+msgid "Three reading modes: feed summary, full article extracted from the website, and the original page inside the app."
 msgstr ""
 
-#: src/changelog.rs:55
-msgid "System installation in /opt with a background service that starts with the session and keeps syncing and notifying without the window open."
+#: src/changelog.rs:57
+msgid "Reliable website icons, validated and cached, with an initials avatar when no icon is available."
 msgstr ""
 
 #: src/changelog.rs:58
-msgid "Edit a feed's address and name from its context menu."
+msgid "Automatic sync every 5 minutes, 30 minutes or 1 hour, downloading only feeds that changed."
 msgstr ""
 
 #: src/changelog.rs:59
-msgid "Per-feed filters by keywords or regular expressions, to hide matching articles or show only them."
+msgid "Notifications for new articles and an option to keep syncing in the background."
+msgstr ""
+
+#: src/changelog.rs:60
+msgid "Unread and starred articles, search, and mark all as read."
+msgstr ""
+
+#: src/changelog.rs:61
+msgid "OPML import and export to migrate from other feed readers."
+msgstr ""
+
+#: src/changelog.rs:62
+msgid "Interface in Portuguese, English and Spanish, switchable without restarting."
 msgstr ""
 
 #: src/changelog.rs:63
-msgid "Window buttons no longer disappear when the reader pane is made narrow."
+msgid "Keyboard shortcuts to navigate and read articles."
 msgstr ""
 
 #: src/changelog.rs:64
-msgid "No more graphics warnings when maximizing or resizing the window."
+msgid "About dialog and changelog in the main menu."
 msgstr ""
 
 #: src/changelog.rs:65
-msgid "Notifications for a newly added feed show its name instead of its address."
+msgid "Application icon, also used by the launcher."
 msgstr ""
 
 #: src/changelog.rs:66
-msgid "Reading articles from many websites no longer piles up browser processes and memory."
+msgid "System installation in /opt with a background service that starts with the session and keeps syncing and notifying without the window open."
+msgstr ""
+
+#: src/changelog.rs:69
+msgid "Edit a feed's address and name from its context menu."
+msgstr ""
+
+#: src/changelog.rs:70
+msgid "Per-feed filters by keywords or regular expressions, to hide matching articles or show only them."
 msgstr ""
 
 #: src/changelog.rs:74
-msgid "Added"
+msgid "Window buttons no longer disappear when the reader pane is made narrow."
 msgstr ""
 
 #: src/changelog.rs:75
-msgid "Changed"
+msgid "No more graphics warnings when maximizing or resizing the window."
 msgstr ""
 
 #: src/changelog.rs:76
+msgid "Notifications for a newly added feed show its name instead of its address."
+msgstr ""
+
+#: src/changelog.rs:77
+msgid "Reading articles from many websites no longer piles up browser processes and memory."
+msgstr ""
+
+#: src/changelog.rs:85
+msgid "Added"
+msgstr ""
+
+#: src/changelog.rs:86
+msgid "Changed"
+msgstr ""
+
+#: src/changelog.rs:87
 msgid "Fixed"
 msgstr ""
 
@@ -346,15 +362,15 @@ msgstr[1] ""
 msgid "Line {line}: invalid regular expression ({error})"
 msgstr ""
 
-#: src/html.rs:75
+#: src/html.rs:78
 msgid "This feed has no summary. Use “Full” to read the text."
 msgstr ""
 
-#: src/html.rs:77
+#: src/html.rs:80
 msgid "%m/%d/%Y %H:%M"
 msgstr ""
 
-#: src/html.rs:84
+#: src/html.rs:87
 msgid "Full article"
 msgstr ""
 

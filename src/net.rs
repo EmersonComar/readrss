@@ -226,7 +226,8 @@ fn entry_to_article(entry: feed_rs::model::Entry, current: f64) -> NewArticle {
     {
         summary = body;
     }
-    let published = entry.published.or(entry.updated).map(|d| d.timestamp() as f64).unwrap_or(current).min(current);
+    let published =
+        entry.published.or(entry.updated).map(|d| d.timestamp().as_second() as f64).unwrap_or(current).min(current);
     NewArticle {
         guid: entry.id,
         title: entry.title.map(|t| t.content).unwrap_or_default(),

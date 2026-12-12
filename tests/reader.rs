@@ -1,14 +1,20 @@
 //! Leitor (HTML) e tempo relativo. Um único teste: trocar de idioma altera estado global do
 //! processo (LANGUAGE), e testes paralelos interfeririam entre si.
 
-use chrono::{Local, TimeZone};
+use jiff::{civil::Date, tz::TimeZone};
 use readrss::db::{Article, now};
 use readrss::html::{render_article, render_message};
 use readrss::i18n;
 use readrss::window::relative_time;
 
 fn local(y: i32, m: u32, d: u32, h: u32, min: u32) -> f64 {
-    Local.with_ymd_and_hms(y, m, d, h, min, 0).single().unwrap().timestamp() as f64
+    Date::new(y as i16, m as i8, d as i8)
+        .unwrap()
+        .at(h as i8, min as i8, 0, 0)
+        .to_zoned_datetime(TimeZone::system())
+        .unwrap()
+        .timestamp()
+        .as_second() as f64
 }
 
 fn article() -> Article {

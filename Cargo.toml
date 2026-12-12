@@ -31,14 +31,14 @@ harness = false
 adw = { version = "0.9", package = "libadwaita", features = ["v1_7"] }
 gtk = { version = "0.11", package = "gtk4", features = ["v4_18"] }
 webkit6 = { version = "0.6", features = ["v2_50"] }
-rusqlite = "0.40"
+rusqlite = "0.41"
 feed-rs = "3"
 ureq = { version = "3", default-features = false, features = ["native-tls-no-default", "gzip"] }
-dom_smoothie = "0.18"
+dom_smoothie = "0.19"
 dom_query = "0.29"
 gettext-rs = { version = "0.8", features = ["gettext-system"] }
 url = "2"
-chrono = { version = "0.4", default-features = false, features = ["clock"] }
+jiff = "1"
 fancy-regex = "0.19"
 unicode-normalization = "0.1"
 quick-xml = "0.42"

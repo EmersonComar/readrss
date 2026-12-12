@@ -55,9 +55,15 @@ pub fn show_changelog(parent: &impl IsA<gtk::Widget>) -> adw::Dialog {
     let page = adw::PreferencesPage::new();
     for release in RELEASES {
         let (y, m, d) = release.date;
-        let timestamp = chrono::NaiveDate::from_ymd_opt(y, m, d)
-            .and_then(|date| date.and_hms_opt(12, 0, 0))
-            .map(|dt| dt.and_utc().timestamp() as f64)
+        let timestamp = i16::try_from(y)
+            .ok()
+            .and_then(|year| {
+                let month = i8::try_from(m).ok()?;
+                let day = i8::try_from(d).ok()?;
+                let date = jiff::civil::Date::new(year, month, day).ok()?;
+                let datetime = date.at(12, 0, 0, 0).to_zoned_datetime(jiff::tz::TimeZone::UTC).ok()?;
+                Some(datetime.timestamp().as_second() as f64)
+            })
             .unwrap_or_default();
         let group = adw::PreferencesGroup::builder()
             .title(fill(&gettext("Version {version}"), &[("version", &release.version)]))

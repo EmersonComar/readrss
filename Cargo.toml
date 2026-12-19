@@ -39,7 +39,7 @@ dom_query = "0.29"
 gettext-rs = { version = "0.8", features = ["gettext-system"] }
 url = "2"
 jiff = "1"
-fancy-regex = "0.20"
+fancy-regex = "0.21"
 unicode-normalization = "0.1"
 quick-xml = "0.42"
 glib-unix = "0.22"
